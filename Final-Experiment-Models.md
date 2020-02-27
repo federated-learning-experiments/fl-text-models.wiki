@@ -1,42 +1,40 @@
 **Final Experiment Models**
 
-Constants:
+### Constants:
 
 - Machine type: GCP n1-highmem-8 (8 vCPUs, 52 GB memory)
-
 - Num training rounds: 800	
 - Batch size: 16
-- Max seq Len: 20
+- Max seq len: 20
 - Max samples: 5k
 - Vocab size: 10k
 - Embedding dim: 100
 - RNN units: 256
-	
 - Validation set: 20k
 - Test set: 100k
 
-- Note: Test set prediction comes from model saved after training round with best validation set performance
-- Note: Notebook to script command and nohup
-	- jupyter nbconvert --to script name_of_notebook.ipynb 
-	- nohup python script name_of_notebook.py
+**Note:** Test set prediction comes from model saved after training round with best validation set performance
+**Note:** Notebook to script command and nohup:
+- jupyter nbconvert --to script name_of_notebook.ipynb 
+- nohup python script name_of_notebook.py
 
-- 00 Baseline: 
+### 00 Baseline: 
 
-	- Random embedding
-	- No full network pretraining
+- Random embedding
+- No full network pretraining
 
-- 01 Pretrained embeddings:
+### 01 Pretrained embeddings:
 
-	- Pretrained embedding
-	- No full network pretraining
+- Pretrained embedding
+- No full network pretraining
 
-- 10 Pretrained model:
+### 10 Pretrained model:
 
-	- Random embedding
-	- Pretrained full network
+- Random embedding
+- Pretrained full network
 
-- 11 Pretrained embedding and pretrained model
+### 11 Pretrained embedding and pretrained model
 
-	- Pretrained embedding
-	- Pretrained full network
+- Pretrained embedding
+- Pretrained full network
 
