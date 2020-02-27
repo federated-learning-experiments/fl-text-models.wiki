@@ -7,6 +7,7 @@
 - Batch size: 16
 - Max seq len: 20
 - Max samples: 5k
+- Client epochs per round: 1
 - Vocab size: 10k
 - Embedding dim: 100
 - RNN units: 256
