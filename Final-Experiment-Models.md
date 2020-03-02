@@ -9,8 +9,8 @@
 - Max samples: 5k
 - Client epochs per round: 1
 - Vocab size: 10k
-- Embedding dim: 100
-- RNN units: 256
+- Embedding dim: 100 for small network, 300 for large network
+- RNN units: 256 for small network, 512 for large network
 - Validation set: 20k
 - Test set: 1M
 
