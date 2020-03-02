@@ -12,7 +12,7 @@
 - Embedding dim: 100
 - RNN units: 256
 - Validation set: 20k
-- Test set: 100k
+- Test set: 1M
 
 **Note:** Test set prediction comes from model saved after training round with best validation set performance
 
