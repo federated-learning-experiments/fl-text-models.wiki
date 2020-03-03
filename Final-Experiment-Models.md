@@ -12,7 +12,7 @@
 - Embedding dim: 100 for small network, 300 for large network
 - RNN units: 256 for small network, 512 for large network
 - Validation set: 20k
-- Test set: 1M
+- Test set: 5M
 
 **Note:** Test set prediction comes from model saved after training round with best validation set performance
 
