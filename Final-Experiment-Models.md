@@ -2,7 +2,7 @@
 
 ### Constants:
 
-- Machine type: GCP n1-highmem-8 (8 vCPUs, 52 GB memory)
+- Machine type: GCP n1-highmem-8 (8 vCPUs, 52 GB memory) for small network, GCP n1-highmem-16 (16 vCPUs, 104 GB memory) for large network
 - Num training rounds: 800	
 - Batch size: 16
 - Max seq len: 20
